@@ -229,14 +229,14 @@
                                     <p class="text-3xl font-black leading-none text-green-700">{{ money(finalPrice(items)) }}$</p>
                                 </div>
 
-                                <p
+                                <!-- <p
                                     v-if="dealEnd(items)"
                                     class="text-right text-xs font-semibold"
                                     :class="dealEnd(items).over ? 'text-red-600' : 'text-slate-600'"
                                 >
                                     {{ dealEnd(items).over ? 'Ended' : 'Deal ends' }}<br />
                                     {{ dealEnd(items).text }}
-                                </p>
+                                </p> -->
                             </div>
 
                             <div class="mt-4 flex gap-2">

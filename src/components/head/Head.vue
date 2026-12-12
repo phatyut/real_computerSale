@@ -11,6 +11,7 @@
         <Menu></Menu>
 
         <div class="flex gap-10">
+            <!-- <font-awesome-icon icon="fa-solid fa-house" /> -->
 
             <div class="flex items-center gap-1 *:hover:underline *:cursor-pointer  bg-white p-1 text-[13px] whitespace-nowrap dark:bg-gray-900">
                 <router-link to="/signup">
